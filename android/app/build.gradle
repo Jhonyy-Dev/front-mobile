@@ -64,20 +64,14 @@ android {
                 storePassword keystoreProperties['storePassword']
                 keyAlias keystoreProperties['keyAlias']
                 keyPassword keystoreProperties['keyPassword']
-            } else {
-                // Configuración de respaldo si no existe key.properties
-                storeFile file("upload-keystore.jks")
-                storePassword "Jhonatanchiroque1@"
-                keyAlias "upload"
-                keyPassword "Jhonatanchiroque1@"
             }
         }
     }
 
     defaultConfig {
-        applicationId "com.trustcountry.citasduales"
+        applicationId "com.trustcountry.citasmixtas"
         minSdkVersion flutter.minSdkVersion // Requerido para awesome_notifications 0.10.0
-        targetSdkVersion 35 // Actualizado a Android 15 para compatibilidad con plugins
+        targetSdkVersion 36 // Requerido por Google Play
         versionCode flutterVersionCode.toInteger()
         versionName flutterVersionName
         multiDexEnabled true

@@ -16,7 +16,7 @@ class MainActivity: FlutterActivity() {
             when (call.method) {
                 "startKeepAliveService" -> {
                     try {
-                        NotificationKeepAliveService.startService(this)
+                        // NotificationKeepAliveService.startService(this) // servicio deshabilitado
                         result.success(true)
                     } catch (e: Exception) {
                         result.error("ERROR", "Failed to start service", e.message)
@@ -44,6 +44,6 @@ class MainActivity: FlutterActivity() {
     override fun onDestroy() {
         super.onDestroy()
         // Iniciar servicio cuando la actividad se destruye
-        NotificationKeepAliveService.startService(this)
+        // NotificationKeepAliveService.startService(this) // servicio deshabilitado
     }
 }
